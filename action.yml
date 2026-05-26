@@ -1,5 +1,195 @@
 name: "Create env"
-description: "Creates a .env file"
+description: "Creates a .env file from the provided inputs"
+inputs:
+  APP_KNEX_DATABASE:
+    description: "Value written as APP_KNEX_DATABASE in the generated .env file"
+    required: false
+  APP_TEST_USER_EMAIL:
+    description: "Value written as APP_TEST_USER_EMAIL in the generated .env file"
+    required: false
+  APP_TEST_USER_PASSWORD:
+    description: "Value written as APP_TEST_USER_PASSWORD in the generated .env file"
+    required: false
+  CAMPAIGN_PORTAL_URL:
+    description: "Value written as CAMPAIGN_PORTAL_URL in the generated .env file"
+    required: false
+  CLIENT_DASHBOARD_TEST_PASSWORD:
+    description: "Value written as CLIENT_DASHBOARD_TEST_PASSWORD in the generated .env file"
+    required: false
+  CLIENT_DASHBOARD_TEST_USER:
+    description: "Value written as CLIENT_DASHBOARD_TEST_USER in the generated .env file"
+    required: false
+  CLOUD_SQL_INSTANCE_CONNECTION_NAME:
+    description: "Value written as CLOUD_SQL_INSTANCE_CONNECTION_NAME in the generated .env file"
+    required: false
+  CUSTOMER_PORTAL_URL:
+    description: "Value written as CUSTOMER_PORTAL_URL in the generated .env file"
+    required: false
+  DASHBOARD_TEST_USER_EMAIL:
+    description: "Value written as DASHBOARD_TEST_USER_EMAIL in the generated .env file"
+    required: false
+  DASHBOARD_TEST_USER_PASSWORD:
+    description: "Value written as DASHBOARD_TEST_USER_PASSWORD in the generated .env file"
+    required: false
+  DEBUG_BUILD:
+    description: "Value written as DEBUG_BUILD in the generated .env file"
+    required: false
+  DS_AUTH_SERVER:
+    description: "Value written as DS_AUTH_SERVER in the generated .env file"
+    required: false
+  DS_CLIENT_ID:
+    description: "Value written as DS_CLIENT_ID in the generated .env file"
+    required: false
+  DS_IMPERSONATED_USER_GUID:
+    description: "Value written as DS_IMPERSONATED_USER_GUID in the generated .env file"
+    required: false
+  DS_PRIVATE_KEY:
+    description: "Value written as DS_PRIVATE_KEY in the generated .env file"
+    required: false
+  GEOPATH_API_KEY:
+    description: "Value written as GEOPATH_API_KEY in the generated .env file"
+    required: false
+  GOOGLE_MAPS_KEY:
+    description: "Value written as GOOGLE_MAPS_KEY in the generated .env file"
+    required: false
+  HUBSPOT_API_KEY:
+    description: "Value written as HUBSPOT_API_KEY in the generated .env file"
+    required: false
+  JWT_SECRET:
+    description: "Value written as JWT_SECRET in the generated .env file"
+    required: false
+  JWT_TOKEN:
+    description: "Value written as JWT_TOKEN in the generated .env file"
+    required: false
+  KNEX_DATABASE:
+    description: "Value written as KNEX_DATABASE in the generated .env file"
+    required: false
+  KNEX_DB_HOST:
+    description: "Value written as KNEX_DB_HOST in the generated .env file"
+    required: false
+  KNEX_PASSWORD:
+    description: "Value written as KNEX_PASSWORD in the generated .env file"
+    required: false
+  KNEX_USER:
+    description: "Value written as KNEX_USER in the generated .env file"
+    required: false
+  LAMAR_CLIENT_ID:
+    description: "Value written as LAMAR_CLIENT_ID in the generated .env file"
+    required: false
+  LAMAR_CLIENT_SECRET:
+    description: "Value written as LAMAR_CLIENT_SECRET in the generated .env file"
+    required: false
+  LTL_PASSWORD:
+    description: "Value written as LTL_PASSWORD in the generated .env file"
+    required: false
+  LTL_USER:
+    description: "Value written as LTL_USER in the generated .env file"
+    required: false
+  MAILCHIMP_API_KEY:
+    description: "Value written as MAILCHIMP_API_KEY in the generated .env file"
+    required: false
+  MAILTRAP_ENABLED:
+    description: "Value written as MAILTRAP_ENABLED in the generated .env file"
+    required: false
+  MAILTRAP_HOST:
+    description: "Value written as MAILTRAP_HOST in the generated .env file"
+    required: false
+  MAILTRAP_PASS:
+    description: "Value written as MAILTRAP_PASS in the generated .env file"
+    required: false
+  MAILTRAP_PORT:
+    description: "Value written as MAILTRAP_PORT in the generated .env file"
+    required: false
+  MAILTRAP_USER:
+    description: "Value written as MAILTRAP_USER in the generated .env file"
+    required: false
+  MILKMONEY_GITHUB_TOKEN:
+    description: "Value written as MILKMONEY_GITHUB_TOKEN in the generated .env file"
+    required: false
+  MONEY_EMAIL_ADDRESS:
+    description: "Value written as MONEY_EMAIL_ADDRESS in the generated .env file"
+    required: false
+  MONEY_EMAIL_PASSWORD:
+    description: "Value written as MONEY_EMAIL_PASSWORD in the generated .env file"
+    required: false
+  MONGO_DB_CONNECTION_STRING:
+    description: "Value written as MONGO_DB_CONNECTION_STRING in the generated .env file"
+    required: false
+  OPENAI_API_KEY:
+    description: "Value written as OPENAI_API_KEY in the generated .env file"
+    required: false
+  OPENAI_MODEL:
+    description: "Value written as OPENAI_MODEL in the generated .env file"
+    required: false
+  OPENAI_REASONING_EFFORT:
+    description: "Value written as OPENAI_REASONING_EFFORT in the generated .env file"
+    required: false
+  PHOTOGRAPHER_DASHBOARD_TEST_PASSWORD:
+    description: "Value written as PHOTOGRAPHER_DASHBOARD_TEST_PASSWORD in the generated .env file"
+    required: false
+  PHOTOGRAPHER_DASHBOARD_TEST_USER:
+    description: "Value written as PHOTOGRAPHER_DASHBOARD_TEST_USER in the generated .env file"
+    required: false
+  PHP_API:
+    description: "Value written as PHP_API in the generated .env file"
+    required: false
+  PORT:
+    description: "Value written as PORT in the generated .env file"
+    required: false
+  PRINTER_DASHBOARD_TEST_PASSWORD:
+    description: "Value written as PRINTER_DASHBOARD_TEST_PASSWORD in the generated .env file"
+    required: false
+  PRINTER_DASHBOARD_TEST_USER:
+    description: "Value written as PRINTER_DASHBOARD_TEST_USER in the generated .env file"
+    required: false
+  PROPOSAL_PORTAL_URL:
+    description: "Value written as PROPOSAL_PORTAL_URL in the generated .env file"
+    required: false
+  QUICKBOOK_DEV_MODE:
+    description: "Value written as QUICKBOOK_DEV_MODE in the generated .env file"
+    required: false
+  QUICKBOOKS_CLIENT_ID:
+    description: "Value written as QUICKBOOKS_CLIENT_ID in the generated .env file"
+    required: false
+  QUICKBOOKS_CLIENT_SECRET:
+    description: "Value written as QUICKBOOKS_CLIENT_SECRET in the generated .env file"
+    required: false
+  REDIS_HOST:
+    description: "Value written as REDIS_HOST in the generated .env file"
+    required: false
+  REDIS_PASSWORD:
+    description: "Value written as REDIS_PASSWORD in the generated .env file"
+    required: false
+  REDIS_PORT:
+    description: "Value written as REDIS_PORT in the generated .env file"
+    required: false
+  SANDBOX_MODE:
+    description: "Value written as SANDBOX_MODE in the generated .env file"
+    required: false
+  SERVER:
+    description: "Value written as SERVER in the generated .env file"
+    required: false
+  SHAI_EMAIL_PASSWORD:
+    description: "Value written as SHAI_EMAIL_PASSWORD in the generated .env file"
+    required: false
+  TAYLOR_EMAIL_PASSWORD:
+    description: "Value written as TAYLOR_EMAIL_PASSWORD in the generated .env file"
+    required: false
+  TEST_APP_KNEX_DATABASE:
+    description: "Value written as TEST_APP_KNEX_DATABASE in the generated .env file"
+    required: false
+  TEST_KNEX_DATABASE:
+    description: "Value written as TEST_KNEX_DATABASE in the generated .env file"
+    required: false
+  TICKETMASTER_API_KEY:
+    description: "Value written as TICKETMASTER_API_KEY in the generated .env file"
+    required: false
+  VENDOR_DASHBOARD_TEST_PASSWORD:
+    description: "Value written as VENDOR_DASHBOARD_TEST_PASSWORD in the generated .env file"
+    required: false
+  VENDOR_DASHBOARD_TEST_USER:
+    description: "Value written as VENDOR_DASHBOARD_TEST_USER in the generated .env file"
+    required: false
 runs:
-  using: "node16"
+  using: "node24"
   main: "index.js"
